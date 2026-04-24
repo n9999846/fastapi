@@ -1,0 +1,3 @@
+functioncalling:
+告诉ai函数返回格式从提示词里剥离出来
+mcp就是aiagent与tool通信的通信协议
